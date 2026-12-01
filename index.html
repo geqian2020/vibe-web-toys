@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%AE%3C/text%3E%3C/svg%3E" />
+<title>VibeCoding 解压小玩具实验室</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh; padding: 36px 20px 60px;
+    font-family: system-ui, -apple-system, "Microsoft YaHei", sans-serif;
+    background: linear-gradient(180deg, #b8e8ed 0%, #e7f6ec 55%, #f7f4e8 100%);
+    color: #35524c;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { text-align: center; margin-bottom: 32px; }
+  .badge {
+    display: inline-block; padding: 6px 14px; border-radius: 999px;
+    background: rgba(255,255,255,.78); border: 1px solid #fff;
+    font-size: 12px; font-weight: 800; letter-spacing: .12em; color: #54837a;
+  }
+  h1 { margin: 12px 0 8px; font-size: 30px; font-weight: 900; color: #2b4a44; }
+  p.sub { font-size: 14px; color: #5d7e76; line-height: 1.6; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 18px; }
+  .card {
+    background: rgba(255,255,255,.86); border: 2px solid #fff;
+    border-radius: 24px; padding: 22px;
+    box-shadow: 0 12px 32px rgba(72, 130, 118, .12);
+    display: flex; flex-direction: column; gap: 12px;
+    transition: transform .2s ease;
+  }
+  .card:hover { transform: translateY(-4px); }
+  .ep { font-size: 12px; font-weight: 800; color: #e87a68; letter-spacing: .08em; }
+  .card h2 { font-size: 20px; font-weight: 900; color: #2b4a44; }
+  .card p { font-size: 13px; color: #607f78; line-height: 1.6; }
+  .actions { display: flex; gap: 10px; margin-top: 6px; }
+  a.btn {
+    flex: 1; text-align: center; text-decoration: none;
+    padding: 11px 14px; border-radius: 16px; font-size: 14px; font-weight: 800;
+  }
+  a.primary { background: #ef8b79; color: #fff; box-shadow: 0 6px 16px rgba(239,139,121,.3); }
+  a.ghost { background: #e3f3ec; color: #467367; }
+  footer { text-align: center; margin-top: 38px; font-size: 12px; color: #719189; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="badge">VIBE CODING · 单文件零构建</div>
+    <h1>🎮 一行提示词小玩具实验室</h1>
+    <p class="sub">刷抖音刷到好玩意，直接用规则书 + 一行提示词搓成打开即玩的单文件 HTML 小玩具。所有源码与提示词全开源自取。</p>
+  </header>
+  <div class="grid">
+    <article class="card">
+      <div class="ep">EP01 · 3D 解压清洁</div>
+      <h2>🐷 魔改 3D 洗泥猪 2.0</h2>
+      <p>软体 Q 弹肉感抖动 + 顺身流淌泥水涟漪 + 泡泡洗车机 + 99.9% 耳后顽固泥点 + 三款隐藏皮肤中文道谢。</p>
+      <div class="actions">
+        <a class="btn primary" href="./01_muddy_pig_v2/index.html">💦 立即开玩</a>
+        <a class="btn ghost" href="./01_muddy_pig_v2/PROMPT.md">⚡ 看提示词</a>
+      </div>
+    </article>
+  </div>
+  <footer>遵循 GAME_RULES.md · 0 构建 · 0 后端 · 持续更新中</footer>
+</div>
+</body>
+</html>
